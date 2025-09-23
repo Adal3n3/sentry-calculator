@@ -6,6 +6,8 @@
 
 A modern, responsive calculator application built with vanilla JavaScript, HTML, and CSS. Inspired by Sentry's design system with a sleek dark theme and smooth animations.
 
+https://adal3n3.github.io/sentry-calculator/
+
 ## Features
 
 - **Modern UI**: Clean, professional interface inspired by Sentry's design language
