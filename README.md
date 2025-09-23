@@ -1,5 +1,9 @@
 # Sentry Calculator
 
+[![CI](https://github.com/Adal3n3/sentry-calculator/actions/workflows/ci.yml/badge.svg)](https://github.com/Adal3n3/sentry-calculator/actions/workflows/ci.yml)
+[![Deploy](https://github.com/Adal3n3/sentry-calculator/actions/workflows/deploy.yml/badge.svg)](https://github.com/Adal3n3/sentry-calculator/actions/workflows/deploy.yml)
+[![Code Quality](https://github.com/Adal3n3/sentry-calculator/actions/workflows/code-quality.yml/badge.svg)](https://github.com/Adal3n3/sentry-calculator/actions/workflows/code-quality.yml)
+
 A modern, responsive calculator application built with vanilla JavaScript, HTML, and CSS. Inspired by Sentry's design system with a sleek dark theme and smooth animations.
 
 ## Features
@@ -37,6 +41,8 @@ A modern, responsive calculator application built with vanilla JavaScript, HTML,
 - **CSS3**: Modern styling with CSS Grid, Flexbox, and custom properties
 - **JavaScript (ES6+)**: Object-oriented calculator logic with event handling
 - **Google Fonts**: Inter font family for typography
+- **Jest**: Testing framework with coverage reporting
+- **GitHub Actions**: Automated CI/CD pipeline
 
 ## File Structure
 
@@ -73,6 +79,35 @@ Calculator/
    ```
 
 4. Visit `http://localhost:8000` in your browser
+
+## Development
+
+### Running Tests
+
+```bash
+# Run all tests
+npm test
+
+# Run tests in watch mode
+npm run test:watch
+
+# Generate coverage report
+npm run test:coverage
+
+# Generate JUnit XML report
+npm run test:junit
+```
+
+### CI/CD Pipeline
+
+This project uses GitHub Actions for continuous integration and deployment:
+
+- **CI Workflow** (`ci.yml`): Runs tests, generates coverage reports, and performs security audits on every push and pull request
+- **Deploy Workflow** (`deploy.yml`): Automatically deploys the application to GitHub Pages when changes are pushed to the main branch
+- **Code Quality Workflow** (`code-quality.yml`): Performs additional code quality checks and analysis
+- **Dependabot**: Automatically creates pull requests for dependency updates
+
+The application is automatically deployed to GitHub Pages and includes a coverage report accessible at `/coverage/`.
 
 ## Design System
 
