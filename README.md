@@ -104,12 +104,51 @@ npm run test:junit
 
 This project uses GitHub Actions for continuous integration and deployment:
 
-- **CI Workflow** (`ci.yml`): Runs tests, generates coverage reports, and performs security audits on every push and pull request
+- **CI Workflow** (`ci.yml`): Runs tests, generates coverage reports, uploads test analytics to Sentry, and performs security audits on every push and pull request
 - **Deploy Workflow** (`deploy.yml`): Automatically deploys the application to GitHub Pages when changes are pushed to the main branch
 - **Code Quality Workflow** (`code-quality.yml`): Performs additional code quality checks and analysis
 - **Dependabot**: Automatically creates pull requests for dependency updates
 
 The application is automatically deployed to GitHub Pages and includes a coverage report accessible at `/coverage/`.
+
+### Sentry Test Analytics
+
+This project is configured with [Sentry Test Analytics](https://docs.sentry.io/product/test-analytics/) to provide actionable insights into CI test runs, helping identify flaky tests, track failures, and optimize the test suite.
+
+#### Features:
+- **Flaky Test Detection**: Automatically identifies tests that fail intermittently
+- **Failure Tracking**: Monitors cumulative failures and test run efficiency
+- **Performance Insights**: Tracks slowest tests and overall test suite performance
+- **GitHub Integration**: Test results appear in pull request comments
+
+#### Setup Requirements:
+
+To enable Sentry Test Analytics for this project, you need to:
+
+1. **Install the Sentry GitHub App** on your repository ✅ (Already completed)
+2. **Configure OIDC Authentication**: This project uses OpenID Connect (OIDC) for secure authentication
+   - No repository secrets required - authentication is handled automatically via OIDC
+   - The workflow has the necessary `id-token: write` permission configured
+   - Sentry will authenticate your GitHub Actions using the OIDC token
+
+#### How It Works:
+
+The CI workflow automatically:
+1. Runs Jest tests with JUnit XML output
+2. Authenticates with Sentry using OIDC (no secrets required)
+3. Uploads test results to Sentry using the `getsentry/prevent-action`
+4. Generates test analytics reports visible in:
+   - Sentry Test Analytics dashboard
+   - GitHub pull request comments
+   - Workflow logs
+
+Test results are uploaded on every CI run, providing continuous insights into test health and performance.
+
+#### Security Benefits of OIDC:
+- **No Long-lived Secrets**: No need to manage repository tokens
+- **Automatic Token Rotation**: OIDC tokens are short-lived and automatically rotated
+- **Enhanced Security**: Reduces the risk of token compromise
+- **Simplified Management**: No manual token configuration required
 
 ## Design System
 
