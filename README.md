@@ -1,5 +1,6 @@
 # Sentry Calculator
 
+https://adal3n3.github.io/sentry-calculator/
 A modern, responsive calculator application built with vanilla JavaScript, HTML, and CSS. Inspired by Sentry's design system with a sleek dark theme and smooth animations.
 
 ## Features
