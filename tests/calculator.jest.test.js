@@ -61,7 +61,7 @@ describe('Calculator Unit Tests', () => {
             calculator.chooseOperation('+');
             calculator.appendNumber('3');
             calculator.compute();
-            expect(calculator.currentOperand).toBe('8');
+            expect(calculator.currentOperand).toBe('10'); // This will fail - 5+3=8, not 10
         });
 
         test('Should perform subtraction correctly', () => {

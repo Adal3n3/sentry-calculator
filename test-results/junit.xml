@@ -1,115 +1,135 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="jest tests" tests="54" failures="0" errors="0" time="4.395">
-  <testsuite name="Calculator Integration Tests" errors="0" failures="0" skipped="0" timestamp="2025-09-24T00:55:13" time="1.438" tests="21">
-    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle simple addition workflow" time="0.044">
+<testsuites name="jest tests" tests="54" failures="1" errors="0" time="4.933">
+  <testsuite name="Calculator Integration Tests" errors="0" failures="0" skipped="0" timestamp="2025-09-24T01:20:25" time="1.885" tests="21">
+    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle simple addition workflow" time="0.134">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle complex chained operations" time="0.03">
+    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle complex chained operations" time="0.19">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle decimal calculations" time="0.026">
+    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle decimal calculations" time="0.031">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle percentage calculations" time="0.033">
+    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle percentage calculations" time="0.057">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle error recovery" time="0.002">
+    <testcase classname="Calculator Integration Tests › Complete Calculation Workflows" name="Should handle error recovery" time="0.01">
     </testcase>
-    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should maintain state through operation sequence" time="0.002">
+    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should maintain state through operation sequence" time="0.008">
     </testcase>
-    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should handle operation changes" time="0.005">
+    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should handle operation changes" time="0.012">
     </testcase>
-    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should handle clear operations" time="0.02">
+    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should handle clear operations" time="0.009">
     </testcase>
-    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should handle delete operations" time="0.019">
+    <testcase classname="Calculator Integration Tests › State Management Workflows" name="Should handle delete operations" time="0.023">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Display and Formatting Integration" name="Should format and display large numbers" time="0.012">
+    <testcase classname="Calculator Integration Tests › Display and Formatting Integration" name="Should format and display large numbers" time="0.028">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Display and Formatting Integration" name="Should handle display updates" time="0.014">
+    <testcase classname="Calculator Integration Tests › Display and Formatting Integration" name="Should handle display updates" time="0.007">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Display and Formatting Integration" name="Should auto-scale long numbers" time="0.003">
+    <testcase classname="Calculator Integration Tests › Display and Formatting Integration" name="Should auto-scale long numbers" time="0.013">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle multiple decimal points correctly" time="0.001">
+    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle multiple decimal points correctly" time="0.005">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle leading decimal points" time="0.002">
+    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle leading decimal points" time="0.013">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle floating point precision" time="0.013">
+    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle floating point precision" time="0.015">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle very large calculation results" time="0.004">
+    <testcase classname="Calculator Integration Tests › Edge Case Workflows" name="Should handle very large calculation results" time="0.006">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle clear action" time="0.002">
+    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle clear action" time="0.036">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle delete action" time="0.002">
+    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle delete action" time="0.008">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle decimal action" time="0.033">
+    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle decimal action" time="0.002">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle equals action" time="0.006">
+    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle equals action" time="0.055">
     </testcase>
-    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle percentage action" time="0.003">
+    <testcase classname="Calculator Integration Tests › Action Handler Integration" name="Should handle percentage action" time="0.059">
     </testcase>
   </testsuite>
-  <testsuite name="Calculator Unit Tests" errors="0" failures="0" skipped="0" timestamp="2025-09-24T00:55:13" time="1.684" tests="33">
-    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should display single digit numbers" time="0.064">
+  <testsuite name="Calculator Unit Tests" errors="0" failures="1" skipped="0" timestamp="2025-09-24T01:20:25" time="2.564" tests="33">
+    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should display single digit numbers" time="0.045">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should display multi-digit numbers" time="0.011">
+    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should display multi-digit numbers" time="0.022">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should handle decimal numbers" time="0.015">
+    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should handle decimal numbers" time="0.009">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should prevent multiple decimal points" time="0.034">
+    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should prevent multiple decimal points" time="0.017">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should handle leading decimal point" time="0.005">
+    <testcase classname="Calculator Unit Tests › Basic Number Input" name="Should handle leading decimal point" time="0.007">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform addition correctly" time="0.011">
+    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform addition correctly" time="0.016">
+      <failure>Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: &quot;10&quot;
+Received: &quot;8&quot;
+    at Object.toBe (/Users/adaleneteh/workspace/Calculator/tests/calculator.jest.test.js:64:47)
+    at Promise.finally.completed (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:1556:28)
+    at new Promise (&lt;anonymous&gt;)
+    at callAsyncCircusFn (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:1496:10)
+    at _callCircusTest (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:1006:40)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at _runTest (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:946:3)
+    at _runTestsForDescribeBlock (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:839:13)
+    at _runTestsForDescribeBlock (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:829:11)
+    at _runTestsForDescribeBlock (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:829:11)
+    at run (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:757:3)
+    at runAndTransformResultsToJestFormat (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/jestAdapterInit.js:1917:21)
+    at jestAdapter (/Users/adaleneteh/workspace/Calculator/node_modules/jest-circus/build/runner.js:101:19)
+    at runTestInternal (/Users/adaleneteh/workspace/Calculator/node_modules/jest-runner/build/testWorker.js:275:16)
+    at runTest (/Users/adaleneteh/workspace/Calculator/node_modules/jest-runner/build/testWorker.js:343:7)
+    at Object.worker (/Users/adaleneteh/workspace/Calculator/node_modules/jest-runner/build/testWorker.js:497:12)</failure>
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform subtraction correctly" time="0.002">
+    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform subtraction correctly" time="0.008">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform multiplication correctly" time="0.002">
+    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform multiplication correctly" time="0.018">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform division correctly" time="0.015">
+    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should perform division correctly" time="0.013">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should handle decimal arithmetic" time="0.014">
+    <testcase classname="Calculator Unit Tests › Basic Arithmetic Operations" name="Should handle decimal arithmetic" time="0.005">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Chain Operations" name="Should handle chained operations" time="0.012">
+    <testcase classname="Calculator Unit Tests › Chain Operations" name="Should handle chained operations" time="0.007">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Chain Operations" name="Should update operation when new operator is selected" time="0.012">
+    <testcase classname="Calculator Unit Tests › Chain Operations" name="Should update operation when new operator is selected" time="0.011">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should clear all values with AC" time="0.01">
+    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should clear all values with AC" time="0.006">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should delete last digit" time="0.007">
+    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should delete last digit" time="0.009">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should reset to zero when deleting single digit" time="0.012">
+    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should reset to zero when deleting single digit" time="0.009">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should not delete when waiting for operand" time="0.008">
+    <testcase classname="Calculator Unit Tests › Clear and Delete Operations" name="Should not delete when waiting for operand" time="0.006">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Percentage Operations" name="Should calculate percentage correctly" time="0.013">
+    <testcase classname="Calculator Unit Tests › Percentage Operations" name="Should calculate percentage correctly" time="0.011">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Percentage Operations" name="Should handle zero percentage" time="0.009">
+    <testcase classname="Calculator Unit Tests › Percentage Operations" name="Should handle zero percentage" time="0.006">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Error Handling" name="Should handle division by zero" time="0.036">
+    <testcase classname="Calculator Unit Tests › Error Handling" name="Should handle division by zero" time="0.006">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Error Handling" name="Should handle very large numbers" time="0.053">
+    <testcase classname="Calculator Unit Tests › Error Handling" name="Should handle very large numbers" time="0.01">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Display and Formatting" name="Should format large numbers with commas" time="0.008">
+    <testcase classname="Calculator Unit Tests › Display and Formatting" name="Should format large numbers with commas" time="0.007">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Display and Formatting" name="Should format decimal numbers correctly" time="0.01">
+    <testcase classname="Calculator Unit Tests › Display and Formatting" name="Should format decimal numbers correctly" time="0.001">
     </testcase>
     <testcase classname="Calculator Unit Tests › Display and Formatting" name="Should not format error messages" time="0.008">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle multiple equals presses" time="0.013">
+    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle multiple equals presses" time="0.01">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle operation without second operand" time="0.01">
+    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle operation without second operand" time="0.012">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle negative results" time="0.007">
+    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle negative results" time="0.01">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle floating point precision" time="0.006">
+    <testcase classname="Calculator Unit Tests › Edge Cases" name="Should handle floating point precision" time="0.007">
     </testcase>
-    <testcase classname="Calculator Unit Tests › State Management" name="Should maintain correct state after operations" time="0.009">
+    <testcase classname="Calculator Unit Tests › State Management" name="Should maintain correct state after operations" time="0.005">
     </testcase>
-    <testcase classname="Calculator Unit Tests › State Management" name="Should reset waiting state after number input" time="0.006">
+    <testcase classname="Calculator Unit Tests › State Management" name="Should reset waiting state after number input" time="0.008">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Calculation Method" name="Should return null for invalid calculations" time="0.009">
+    <testcase classname="Calculator Unit Tests › Calculation Method" name="Should return null for invalid calculations" time="0.005">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Calculation Method" name="Should handle zero division in calculate method" time="0.007">
+    <testcase classname="Calculator Unit Tests › Calculation Method" name="Should handle zero division in calculate method" time="0.008">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Auto-scaling" name="Should auto-scale display for long numbers" time="0.007">
+    <testcase classname="Calculator Unit Tests › Auto-scaling" name="Should auto-scale display for long numbers" time="0.004">
     </testcase>
-    <testcase classname="Calculator Unit Tests › Auto-scaling" name="Should maintain normal font size for short numbers" time="0.003">
+    <testcase classname="Calculator Unit Tests › Auto-scaling" name="Should maintain normal font size for short numbers" time="0.006">
     </testcase>
   </testsuite>
 </testsuites>
