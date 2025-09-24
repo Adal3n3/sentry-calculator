@@ -369,3 +369,8 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
+// Export for Node.js testing
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { SentryCalculator };
+}
