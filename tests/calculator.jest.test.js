@@ -4,7 +4,7 @@
  */
 
 // Import the calculator class
-const { SentryCalculator } = require('../calculator.module.js');
+const { SentryCalculator } = require('../script.js');
 
 describe('Calculator Unit Tests', () => {
     let calculator;
