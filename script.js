@@ -8,6 +8,8 @@ class SentryCalculator {
         this.currentOperandElement = document.getElementById('currentOperand');
         this.previousOperandElement = document.getElementById('previousOperand');
         
+        this.clickSound = new Audio('https://assets.mixkit.co/sfx/preview/mixkit-sci-fi-click-900.mp3');
+
         this.initializeEventListeners();
         this.updateDisplay();
     }
@@ -44,10 +46,8 @@ class SentryCalculator {
     }
 
     addButtonPressAnimation(button) {
-        button.classList.add('pressed');
-        setTimeout(() => {
-            button.classList.remove('pressed');
-        }, 150);
+        this.clickSound.currentTime = 0;
+        this.clickSound.play();
     }
 
     handleKeyboardInput(e) {
